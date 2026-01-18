@@ -1,0 +1,9 @@
+The "electricty market" is a place where firms can secure or promise power (amount: MWh) from or to the grid at some future point in time. Many focus only on this market layer where most of the economics happens. However, different to financal markets where trading merely changes digital legers of asset ownership, electricity is ultimately delivered in phyical form. Settlement requires the coordination of a number of electrical and thermodynamical systems, all facing their individual constraints. [ +market frictions...]. 
+To improve my understanding of this market I want to explore the economics in electricity markets resulting from this destinction from financial markets. 
+
+The objective of an optimal electricity market is to create a resilient system that will absorb fluctuations in physical conditions.
+Prediction markets bring value to this coordination problem by aggregating information on these constraints and creating financial incentives to efficiently allocate capital and capacity. 
+
+By conceptualising these constraints for a non-technical audience I will motivate questions based on first principles to understand incentives and responsibilities of market operators and participants. 
+Coming from economics, I will apply ideas on how to design market structures to achieve financial market stability.
+
